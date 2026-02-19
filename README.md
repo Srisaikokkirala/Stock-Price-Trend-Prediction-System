@@ -17,7 +17,7 @@ The **Stock Price Trend Prediction System** is a Machine Learning project develo
 
 ---
 
-## 🛠️Tech Stack
+## Tech Stack
 
 * Python
 * Pandas
